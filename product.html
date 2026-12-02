@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Товар — СпортБаза</title>
+  <meta name="description" content="Карточка товара СпортБазы: фото, цена, наличие и характеристики.">
+  <meta property="og:title" content="Товар — СпортБаза">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('sportbaza-theme')||'light'}catch(e){}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="wrap head-row">
+      <a class="logo" href="index.html">Спорт<span>База</span></a>
+      <nav class="menu" aria-label="Основное меню">
+        <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="cart.html">Корзина <span class="count" data-cart-count>0</span></a></li>
+        <li><a href="order.html">Заказ</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="head-phone" href="tel:+74950000000">+7 495 000-00-00</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Тёмная тема" data-theme-toggle>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <nav class="crumbs wrap" aria-label="Хлебные крошки">
+      <ol><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li aria-current="page">Товар</li></ol>
+    </nav>
+    <div data-product>
+      <noscript><p class="wrap">Карточка товара строится скриптом — включите JavaScript.</p></noscript>
+    </div>
+    <section class="section wrap" aria-labelledby="related-title" data-related-section>
+      <h2 id="related-title">С этим берут</h2>
+      <ul class="goods goods-4" data-related></ul>
+    </section>
+    <dialog class="quick" aria-labelledby="quick-title" data-modal>
+      <button class="quick-close" type="button" aria-label="Закрыть" data-close>×</button>
+      <img src="images/bike-400.jpg" alt="" width="525" height="350" data-quick-image>
+      <div class="quick-body">
+          <p class="good-cat" data-modal-category></p>
+        <h2 id="quick-title" data-quick-title>Товар</h2>
+        <p data-quick-description></p>
+        <p class="price" data-quick-price></p>
+          <p class="stock" data-modal-stock></p>
+        <div class="good-actions">
+            <button class="btn" type="button" data-modal-add>В корзину</button>
+            <a class="btn btn-ghost" href="product.html" data-modal-link>Подробнее</a>
+        </div>
+      </div>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <section>
+        <h2>СпортБаза</h2>
+        <p>Инвентарь для велоспорта, игровых видов, фитнеса, зимнего спорта и туризма. Доставка по Москве и
+          самовывоз со склада.</p>
+      </section>
+      <section>
+        <h2>Покупателям</h2>
+        <ul>
+          <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+          <li><a href="order.html">Оформить заказ</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Связь</h2>
+        <ul>
+          <li><a href="tel:+74950000000">+7 495 000-00-00</a></li>
+          <li><a href="contacts.html">Москва, Варшавское шоссе, 47</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="wrap copy">© 2026 СпортБаза · учебный проект · Миненков Николай Максимович, группа ЭФБО-13-25</p>
+  </footer>
+  <p class="visually-hidden" role="status" data-status></p>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

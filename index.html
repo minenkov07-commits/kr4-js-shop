@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Спортивный инвентарь с доставкой по Москве — СпортБаза</title>
+  <meta name="description" content="СпортБаза — инвентарь для велоспорта, игр, фитнеса, зимнего спорта и туризма с доставкой по Москве.">
+  <meta property="og:title" content="Спортивный инвентарь с доставкой по Москве — СпортБаза">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('sportbaza-theme')||'light'}catch(e){}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="wrap head-row">
+      <a class="logo" href="index.html">Спорт<span>База</span></a>
+      <nav class="menu" aria-label="Основное меню">
+        <ul>
+        <li><a href="index.html" aria-current="page">Главная</a></li>
+        <li><a href="catalog.html">Каталог</a></li>
+        <li><a href="cart.html">Корзина <span class="count" data-cart-count>0</span></a></li>
+        <li><a href="order.html">Заказ</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="head-phone" href="tel:+74950000000">+7 495 000-00-00</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Тёмная тема" data-theme-toggle>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 id="hero-title">Спортивный инвентарь для тренировок и отдыха</h1>
+          <p>Велосипеды, мячи, гантели, коньки и снаряжение для походов. Привезём по Москве за день или
+            соберём заказ к самовывозу.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="catalog.html">Перейти в каталог</a>
+            <a class="btn btn-outline-light" href="contacts.html">Как нас найти</a>
+          </div>
+        </div>
+        <picture>
+          <source media="(min-width: 600px)" srcset="images/hero.jpg">
+          <img src="images/hero-400.jpg" alt="Стеллаж с медболами и блинами для штанги в спортивном зале"
+            width="525" height="350" fetchpriority="high">
+        </picture>
+      </div>
+    </section>
+    <section class="section wrap" aria-labelledby="perks-title">
+      <h2 id="perks-title">Почему СпортБаза</h2>
+      <ul class="perks">
+        <li class="perk"><strong>Доставка за 1 день</strong>По Москве в пределах МКАД, курьер звонит за час.</li>
+        <li class="perk"><strong>Бесплатно от 5 000 ₽</strong>При меньшей сумме доставка стоит 390 ₽.</li>
+        <li class="perk"><strong>Самовывоз со склада</strong>Варшавское шоссе, 47, ежедневно 9:00–21:00.</li>
+        <li class="perk"><strong>Обмен и возврат</strong>14 дней на обмен, если товар не подошёл.</li>
+      </ul>
+    </section>
+    <section class="section wrap" aria-labelledby="cats-title">
+      <h2 id="cats-title">Разделы каталога</h2>
+      <ul class="chips"><li><a href="catalog.html?category=bike">Велоспорт</a></li><li><a href="catalog.html?category=games">Игровые виды</a></li><li><a href="catalog.html?category=fight">Единоборства</a></li><li><a href="catalog.html?category=fitness">Тренажёры и фитнес</a></li><li><a href="catalog.html?category=winter">Зимний спорт</a></li><li><a href="catalog.html?category=tourism">Туризм</a></li></ul>
+    </section>
+    <section class="section wrap" aria-labelledby="popular-title">
+      <div class="section-head">
+        <h2 id="popular-title">Популярные товары</h2>
+        <a href="catalog.html">Весь каталог</a>
+      </div>
+      <noscript><p>Популярные товары показываются с включённым JavaScript — откройте <a href="catalog.html">каталог</a>.</p></noscript>
+      <ul class="goods goods-4" data-popular>
+      </ul>
+    </section>
+    <dialog class="quick" aria-labelledby="quick-title" data-modal>
+      <button class="quick-close" type="button" aria-label="Закрыть" data-close>×</button>
+      <img src="images/bike-400.jpg" alt="" width="525" height="350" data-quick-image>
+      <div class="quick-body">
+          <p class="good-cat" data-modal-category></p>
+        <h2 id="quick-title" data-quick-title>Товар</h2>
+        <p data-quick-description></p>
+        <p class="price" data-quick-price></p>
+          <p class="stock" data-modal-stock></p>
+        <div class="good-actions">
+            <button class="btn" type="button" data-modal-add>В корзину</button>
+            <a class="btn btn-ghost" href="product.html" data-modal-link>Подробнее</a>
+        </div>
+      </div>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <section>
+        <h2>СпортБаза</h2>
+        <p>Инвентарь для велоспорта, игровых видов, фитнеса, зимнего спорта и туризма. Доставка по Москве и
+          самовывоз со склада.</p>
+      </section>
+      <section>
+        <h2>Покупателям</h2>
+        <ul>
+          <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+          <li><a href="order.html">Оформить заказ</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Связь</h2>
+        <ul>
+          <li><a href="tel:+74950000000">+7 495 000-00-00</a></li>
+          <li><a href="contacts.html">Москва, Варшавское шоссе, 47</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="wrap copy">© 2026 СпортБаза · учебный проект · Миненков Николай Максимович, группа ЭФБО-13-25</p>
+  </footer>
+  <p class="visually-hidden" role="status" data-status></p>
+  <script src="js/data.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+  <script src="js/validation.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
